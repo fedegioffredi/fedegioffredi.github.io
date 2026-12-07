@@ -52,7 +52,7 @@ body.page .back{display:block}
 @media(max-width:760px){.top{padding:72px 0 60px}.stats{grid-template-columns:repeat(2,1fr);gap:22px}}
 </style>
 <header class="top">
-<img class="bgimg" src="img/hero.svg" alt="">
+<img class="bgimg" src="hero.svg" alt="">
 <div class="w">
 <p class="kicker">Biomedical engineer · in&nbsp;vitro models, scaffolds and devices · Zurich</p>
 <h1>Federica<em>Gioffredi</em></h1>
@@ -89,28 +89,28 @@ body.page .back{display:block}
 <p class="note">These are mine: eight projects from my degree and my thesis. Three I carried out in the lab myself. The other five I designed in full and never got to build, which is the usual shape of an engineering master's, and each one says which it is. I would like the next ones to end at the bench.</p>
 <div class="grid">
 <a class="card" href="#thesis">
-<div class="thumb"><img src="img/thesis-spheroids.png" alt=""></div>
+<div class="thumb"><img src="thesis-spheroids.png" alt=""></div>
 <h3>3D spheroid model for radioenhancement</h3><p>Master's thesis at ETH Zurich and Balgrist: fifteen nanoparticle formulations screened, and a tumour model built to test them properly.</p></a>
 <a class="card" href="#breathlab">
-<div class="thumb"><img src="img/chip-exploded.png" alt=""></div>
+<div class="thumb"><img src="chip-exploded.png" alt=""></div>
 <h3>BreathLab, a lung-on-a-chip</h3><p>Smoke exposure and breathing motion delivered together, the way a real lung receives them.</p></a>
 <a class="card" href="#bioreactor">
-<div class="thumb"><img src="img/bioreactor-chamber.png" alt=""></div>
+<div class="thumb"><img src="bioreactor-chamber.png" alt=""></div>
 <h3>Bioreactor for muscle vibration</h3><p>Several biopsies vibrated identically, in a chamber that has to stay sterile while it shakes.</p></a>
 <a class="card" href="#modeac">
-<div class="thumb"><img src="img/modeac-cover.png" alt=""></div>
+<div class="thumb"><img src="modeac-cover.png" alt=""></div>
 <h3>3D-MODEAC, esophageal adenocarcinoma</h3><p>A tumour model grown on an electrospun membrane from a patient's own organoids.</p></a>
 <a class="card" href="#stent">
-<div class="thumb"><img src="img/stent-coating.png" alt=""></div>
+<div class="thumb"><img src="stent-coating.png" alt=""></div>
 <h3>Dual-functionalised coronary stent</h3><p>One surface asked to heal the vessel and hold back proliferation at the same time.</p></a>
 <a class="card" href="#nanomedicine">
-<div class="thumb"><img src="img/spheroid.jpg" alt=""></div>
+<div class="thumb"><img src="spheroid.jpg" alt=""></div>
 <h3>Nanocarriers for glioblastoma</h3><p>Two carriers built by hand, characterised, and tracked into cells and into a tumour spheroid.</p></a>
 <a class="card" href="#ml">
-<div class="thumb"><img src="img/ml-thumb.svg" alt=""></div>
+<div class="thumb"><img src="ml-thumb.svg" alt=""></div>
 <h3>Weaning from mechanical ventilation</h3><p>Classifiers on clinical data, and how much the answer depends on the way the data is split.</p></a>
 <a class="card" href="#ostomy">
-<div class="thumb"><img src="img/ostomy.svg" alt=""></div>
+<div class="thumb"><img src="ostomy.svg" alt=""></div>
 <h3>Materials for ostomy appliances</h3><p>Why the wafer that holds the bag destroys the skin around a stoma, and what silicone changes.</p></a>
 </div>
 </div></section>
@@ -143,20 +143,20 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="meta">Master's thesis · Ingenuity Lab, ETH Zurich and Balgrist University Hospital · 2025–2026 · <b>carried out in the lab</b></p>
 <p class="desc">Radiotherapy contributes to roughly 40% of cancer cures, and nanoparticles that make tumour cells more sensitive to radiation could widen that margin. Two things stand in the way. The enhancement reported for high-Z particles largely disappears at the beam energies actually used in the clinic. And a particle that simply poisons cells looks, in an ATP assay, exactly like one that enhances radiation.</p>
 <p class="desc">I screened fifteen metal-oxide formulations on a human fibrosarcoma line at kilovolt, megavolt and MeV energies, measuring viability without irradiation alongside every irradiated plate so the two effects could be separated, and checking the same formulations on healthy dermal fibroblasts. One formulation lowered survival with dose while leaving healthy cells untouched, and only under kilovolt beams. Then I built the 3D model the next round of screening needs.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/thesis-timeline.png" alt="Seven-day experimental timeline: seeding, nanoparticle treatment, washing and irradiation, medium refresh, viability assay"></div>
+<div class="figs one"><figure><div class="pane"><img src="thesis-timeline.png" alt="Seven-day experimental timeline: seeding, nanoparticle treatment, washing and irradiation, medium refresh, viability assay"></div>
 <figcaption>The seven-day assay. Optimizing it meant 500 cells per well instead of 1,500 to avoid overconfluence by day 7, a checkerboard plate layout against luminescence crosstalk, and transporting the unirradiated plates exactly like the irradiated ones.</figcaption></figure></div>
-<div class="figs one"><figure><div class="pane"><img src="img/thesis-screening.png" alt="Two bar charts: survival at 0 Gy and R factor after irradiation, for six nanoparticle formulations at three concentrations"></div>
+<div class="figs one"><figure><div class="pane"><img src="thesis-screening.png" alt="Two bar charts: survival at 0 Gy and R factor after irradiation, for six nanoparticle formulations at three concentrations"></div>
 <figcaption>Toxicity on the left, radiation effect on the right, read together. A formulation only counts if it pushes R below 1 while staying above the viability line. Formulations are anonymised.</figcaption></figure></div>
 <div class="figs">
-<figure><div class="pane"><img src="img/thesis-energy.png" alt="R factor against nanoparticle concentration for kV photons, MV photons and MeV electrons"></div>
+<figure><div class="pane"><img src="thesis-energy.png" alt="R factor against nanoparticle concentration for kV photons, MV photons and MeV electrons"></div>
 <figcaption>The dose effect is there at kilovolt energies and gone at clinical ones, which is the honest answer to the question the project asked.</figcaption></figure>
-<figure><div class="pane"><img src="img/thesis-healthy.png" alt="Bar chart of healthy fibroblast survival for eight formulations at three concentrations"></div>
+<figure><div class="pane"><img src="thesis-healthy.png" alt="Bar chart of healthy fibroblast survival for eight formulations at three concentrations"></div>
 <figcaption>Healthy fibroblasts: every formulation stayed above 100% survival, the selected one included.</figcaption></figure>
 </div>
 <div class="figs">
-<figure><div class="pane"><img src="img/thesis-spheroids.png" alt="Brightfield images comparing a loose fibrosarcoma aggregate with a compact Ewing sarcoma spheroid"></div>
+<figure><div class="pane"><img src="thesis-spheroids.png" alt="Brightfield images comparing a loose fibrosarcoma aggregate with a compact Ewing sarcoma spheroid"></div>
 <figcaption>Same protocol, two cell lines. The fibrosarcoma cells only ever made loose aggregates, so I changed the cell line rather than the ambition.</figcaption></figure>
-<figure><div class="pane"><img src="img/thesis-sizes.png" alt="Six brightfield images of spheroids with measured diameters at two methylcellulose concentrations"></div>
+<figure><div class="pane"><img src="thesis-sizes.png" alt="Six brightfield images of spheroids with measured diameters at two methylcellulose concentrations"></div>
 <figcaption>Hanging-drop optimization: diameters around 340 µm, and survival to day 9 that rose from 27% to 69% with the methylcellulose in the drop.</figcaption></figure>
 </div>
 <p class="meth"><b>Methods:</b> sterile 2D and 3D culture of sarcoma lines and primary dermal fibroblasts · nanoparticle suspensions by sonication · irradiation at kV, MV and MeV · CellTiter-Glo viability with luminescence readout · toxicity separated from radiation effect · agarose low-attachment and hanging-drop spheroid protocols · time-lapse microscopy</p>
@@ -168,16 +168,16 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="meta">Practical training in biomedical nanotechnologies · Politecnico di Torino · team of 3 · <b>carried out in the lab</b></p>
 <p class="desc">Glioblastoma is hard to treat partly because almost nothing reaches it, and what does reach it also reaches everything else. The project built two carriers by hand, each by a different self-assembly route, and then asked the harder question: can you prove the particle is actually what you think it is?</p>
 <p class="desc">The first route was nanoprecipitation. A polyurethane core precipitates as its solvent diffuses away, and PEGylated lipids assemble into a shell around it, carrying bortezomib, a proteasome inhibitor. The second was pure electrostatics: siRNA and a cationic polymer condense at an amine-to-phosphate ratio of 3, with 97% of the genetic material encapsulated. Then came the proof. DLS and zeta potential tracked the shell going on, QCM-D followed albumin coupling to the NHS groups live, and a BCA assay put a number on it. Only after that did the particles meet cells: microglia for uptake, and a glioblastoma spheroid grown inside a hydrogel for penetration.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/np-characterisation.png" alt="Three charts: hydrodynamic diameter, zeta potential and bound albumin"></div>
+<div class="figs one"><figure><div class="pane"><img src="np-characterisation.png" alt="Three charts: hydrodynamic diameter, zeta potential and bound albumin"></div>
 <figcaption>Three independent measurements of the same event. The diameter grows by 50 nm, the surface charge moves towards neutral but stays stable, and 131 of the 145 µg of albumin offered ends up bound.</figcaption></figure></div>
-<div class="figs one"><figure><div class="pane"><img src="img/np-uptake-release.png" alt="Bar chart of uptake percentages and a line chart of siRNA release over 21 days"></div>
+<div class="figs one"><figure><div class="pane"><img src="np-uptake-release.png" alt="Bar chart of uptake percentages and a line chart of siRNA release over 21 days"></div>
 <figcaption>What reached the cells, and what came back out. The burst in the first hour is the loosely bound fraction; the rest leaves slowly over three weeks.</figcaption></figure></div>
 <div class="figs">
-<figure><div class="pane"><img src="img/rheology.png" alt="Storage modulus against time for two hydrogels during photocrosslinking"></div>
+<figure><div class="pane"><img src="rheology.png" alt="Storage modulus against time for two hydrogels during photocrosslinking"></div>
 <figcaption>The hydrogel the spheroid lives in, crosslinked under the rheometer. Hyaluronic acid slows the reaction and ends up stiffer.</figcaption></figure>
-<figure><div class="pane"><img src="img/microglia.jpg" alt="Fluorescence image of microglia glowing green"></div>
+<figure><div class="pane"><img src="microglia.jpg" alt="Fluorescence image of microglia glowing green"></div>
 <figcaption>Microglia an hour after exposure, nearly all of them positive for the siRNA carriers.</figcaption></figure>
-<figure><div class="pane"><img src="img/spheroid.jpg" alt="Fluorescence image of a glioblastoma spheroid in hydrogel"></div>
+<figure><div class="pane"><img src="spheroid.jpg" alt="Fluorescence image of a glioblastoma spheroid in hydrogel"></div>
 <figcaption>Glioblastoma spheroid in the hydrogel. Green through the core, red stopped at the rim: size and surface decide who gets in.</figcaption></figure>
 </div>
 <p class="meth"><b>Methods:</b> nanoprecipitation and electrostatic condensation · DLS size, PDI and zeta potential · encapsulation efficiency · UV-Vis release · BCA assay · QCM-D frequency and dissipation · Qubit · gel electrophoresis · GelMA and GelMA/HA rheology, swelling and permeability · flow cytometry · fluorescence microscopy</p>
@@ -188,7 +188,7 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="alt">Weaning from mechanical ventilation</p>
 <p class="meta">Politecnico di Torino · team of 5 · MATLAB · <b>carried out</b></p>
 <p class="desc">Extubating too early and too late are both dangerous. We trained classifiers on a clinical dataset to see how much of that judgement the measurements support, and, more interestingly, how much the answer depends on choices that have nothing to do with the patient: how the data is divided, and how the variables are written down.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/ml.svg" alt="Flow chart of the pipeline from dataset through splitting strategies, encodings, genetic algorithm and three classifiers to confusion matrices"></div>
+<div class="figs one"><figure><div class="pane"><img src="ml.svg" alt="Flow chart of the pipeline from dataset through splitting strategies, encodings, genetic algorithm and three classifiers to confusion matrices"></div>
 <figcaption>Every branch is run end to end, so the three sources of variation can be told apart.</figcaption></figure></div>
 <p class="meth"><b>Methods:</b> data cleaning · construction and test sets · training and validation built by random sampling, hierarchical clustering and self-organizing maps · genetic algorithm feature selection on two encodings · kNN, multilayer perceptron and Bayesian classifiers · confusion matrices and derived metrics</p>
 </article>
@@ -198,9 +198,9 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="meta">Frontiers in bioengineering · Politecnico di Torino · team of 5 · <b>design</b></p>
 <p class="desc">Published chips give you either realistic smoke exposure or biomimetic lung motion, although in a real lung the two are one event: smoke arrives on the breath. We designed a PDMS device that synchronizes them. A porous membrane holds alveolar epithelium on one face and endothelium on the other, a pneumatic microdiaphragm stretches it on a sinusoid, and cigarette smoke extract is pushed through in time with the cycle. Four chips run at once.</p>
 <div class="figs">
-<figure><div class="pane"><img src="img/chip-exploded.png" alt="Exploded CAD view of the three chip layers"></div>
+<figure><div class="pane"><img src="chip-exploded.png" alt="Exploded CAD view of the three chip layers"></div>
 <figcaption>Three layers: smoke injection, fluidic chamber with the cell membrane, pneumatic actuation.</figcaption></figure>
-<figure><div class="pane"><img src="img/chip-assembled.png" alt="CAD view of the assembled chip"></div>
+<figure><div class="pane"><img src="chip-assembled.png" alt="CAD view of the assembled chip"></div>
 <figcaption>Assembled, with four culture chambers in parallel.</figcaption></figure>
 </div>
 <p class="meth"><b>Covered:</b> PDMS device design · oxidative stress and inflammation markers (GSH, 4-HNE, IL-6, IL-8) · LDH release and trypan blue · itemized budget · route to a multi-organ chip<br><b>Built on:</b> Benam et al., <i>Cell Systems</i> 2016, for the smoke-exposure chip, and Stucki et al., <i>Lab on a Chip</i> 2014, for the bio-inspired breathing mechanism.</p>
@@ -212,18 +212,18 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="meta">Regenerative medicine and bioreactors · Politecnico di Torino · team of 7 · <b>design</b></p>
 <p class="desc">A patient who cannot walk loses muscle, and there is evidence that low-amplitude mechanical vibration slows that down: it has been shown to downregulate the atrophy pathway in muscle cells. What is missing is a way to test it properly on real tissue. Our bioreactor holds several skeletal muscle biopsies at once, clamped at both ends, and vibrates all of them identically at 30 Hz for one hour a day over a week, so the comparison happens inside one experiment instead of between experiments.</p>
 <p class="desc">The design problem is that the chamber has to stay sterile and watertight while something vibrates inside it. The motor therefore sits outside and drives a steel shaft through a bellows seal, in its own printed housing because it cannot take humidity, while oxygen and pH sensors and a sampling port let the culture be followed without opening anything.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/bioreactor.svg" alt="Diagram of the bioreactor: biopsies clamped in medium, shaft through a bellows seal, voice coil motor outside"></div>
+<div class="figs one"><figure><div class="pane"><img src="bioreactor.svg" alt="Diagram of the bioreactor: biopsies clamped in medium, shaft through a bellows seal, voice coil motor outside"></div>
 <figcaption>What the machine is for, and where the difficulty sits.</figcaption></figure></div>
 <div class="figs">
-<figure><div class="pane"><img src="img/bioreactor-system.jpg" alt="Schematic of the bioreactor with chamber, sensors, voice coil motor and control"></div>
+<figure><div class="pane"><img src="bioreactor-system.jpg" alt="Schematic of the bioreactor with chamber, sensors, voice coil motor and control"></div>
 <figcaption>System layout with monitoring and control.</figcaption></figure>
-<figure><div class="pane"><img src="img/bioreactor-chamber.png" alt="Dimensioned CAD drawing of the culture chamber"></div>
+<figure><div class="pane"><img src="bioreactor-chamber.png" alt="Dimensioned CAD drawing of the culture chamber"></div>
 <figcaption>Culture chamber, stereolithography in biomedical resin.</figcaption></figure>
-<figure><div class="pane"><img src="img/bioreactor-lid.png" alt="Dimensioned CAD drawing of the chamber and its lid"></div>
+<figure><div class="pane"><img src="bioreactor-lid.png" alt="Dimensioned CAD drawing of the chamber and its lid"></div>
 <figcaption>Chamber and lid, sealed for sterility and for liquid.</figcaption></figure>
-<figure><div class="pane"><img src="img/bioreactor-clamps.png" alt="Dimensioned CAD drawing of the clamping system"></div>
+<figure><div class="pane"><img src="bioreactor-clamps.png" alt="Dimensioned CAD drawing of the clamping system"></div>
 <figcaption>Clamps, modular so biopsies of different sizes fit.</figcaption></figure>
-<figure><div class="pane"><img src="img/bioreactor-shaft.png" alt="Dimensioned CAD drawing of the shaft with two bellows"></div>
+<figure><div class="pane"><img src="bioreactor-shaft.png" alt="Dimensioned CAD drawing of the shaft with two bellows"></div>
 <figcaption>The shaft and its bellows: vibration passes, contamination does not.</figcaption></figure>
 </div>
 <p class="meth"><b>Covered:</b> CAD and material selection · stereolithography in biomedical resin and POM · 316L shaft, PEEK fastening, bellows seal · voice coil actuation with a user interface · dissolved oxygen and pH sensors, glucose sampling · requirement-to-solution matrix · limits, including the missing force measurement that load cells would add</p>
@@ -232,15 +232,15 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <article class="p" id="modeac">
 <h2>3D-MODEAC: Reconstruction and validation of an innovative in vitro model of esophageal adenocarcinoma</h2>
 <p class="meta">Laboratory of tissues and physiological models · Politecnico di Torino · team of 4 · tutors Prof. Valeria Chiono and Alice Zoso · 2025 · <b>design</b></p>
-<div class="figs one"><figure><div class="pane"><img src="img/modeac-cover.png" alt="Title slide of the 3D-MODEAC project showing the reconstructed in vitro model"></div>
+<div class="figs one"><figure><div class="pane"><img src="modeac-cover.png" alt="Title slide of the 3D-MODEAC project showing the reconstructed in vitro model"></div>
 <figcaption>The project in one picture: a membrane, two cell types, and tumour organoids from a patient.</figcaption></figure></div>
 <p class="desc">Esophageal adenocarcinoma kills most of the people who get it, and the models used to test drugs against it do not reproduce the tissue it grows in. We wrote a nineteen-month project for one that would: an electrospun polyurethane membrane functionalized with fibronectin, carrying fibroblasts and epithelial cells at an air–liquid interface, with patient-derived organoids fragmented into it, validated against native biopsies and then challenged with chemotherapy. No animals anywhere in it, by design rather than by accident.</p>
 <div class="figs">
-<figure><div class="pane"><img src="img/transwell.png" alt="Schematic of fibroblasts seeded onto the underside of a membrane in a transwell insert"></div>
+<figure><div class="pane"><img src="transwell.png" alt="Schematic of fibroblasts seeded onto the underside of a membrane in a transwell insert"></div>
 <figcaption>Fibroblasts first, seeded onto the underside of the functionalized membrane with the insert turned over.</figcaption></figure>
-<figure><div class="pane"><img src="img/modeac-coculture.png" alt="Schematic of epithelial cells seeded on top of the membrane above the fibroblast layer, with the medium lowered"></div>
+<figure><div class="pane"><img src="modeac-coculture.png" alt="Schematic of epithelial cells seeded on top of the membrane above the fibroblast layer, with the medium lowered"></div>
 <figcaption>Then epithelial cells on top, and the medium dropped to leave the upper face in air: the double culture at the air-liquid interface, the way the esophagus actually sits.</figcaption></figure>
-<figure><div class="pane"><img src="img/modeac-tumour.png" alt="Schematic of organoid fragments and epithelial cells seeded onto the co-culture"></div>
+<figure><div class="pane"><img src="modeac-tumour.png" alt="Schematic of organoid fragments and epithelial cells seeded onto the co-culture"></div>
 <figcaption>The pathological version: fragments of patient-derived organoids seeded alongside the epithelial cells.</figcaption></figure>
 </div>
 <p class="meth"><b>Covered:</b> electrospinning and fibronectin functionalization · plasma treatment and carbodiimide chemistry · SEM, XPS, contact angle · organoid isolation, expansion and fragmentation · histology, immunofluorescence, qRT-PCR, TEER · 5-FU with oxaliplatin and miRNA-loaded nanoparticles · work packages, milestones, contingency plan, 3Rs compliance</p>
@@ -251,14 +251,14 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="alt">Restenosis in CoCr coronary stents: strategies against it, and an innovative approach</p>
 <p class="meta">Politecnico di Torino · team of 5 · <b>design</b></p>
 <p class="desc">Drug-eluting stents trade one failure for another: keep the polymer and you risk late thrombosis, remove it and the drug is gone within days. Meanwhile the vessel needs to re-line itself with endothelium, which is exactly what an antiproliferative drug prevents. Our proposal puts two functions on the same surface, built up in three steps.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/stent.svg" alt="Diagram of the three functionalization steps on the stent surface and the two opposing functions"></div>
+<div class="figs one"><figure><div class="pane"><img src="stent.svg" alt="Diagram of the three functionalization steps on the stent surface and the two opposing functions"></div>
 <figcaption>The three steps, and why the two functions are deliberately opposed.</figcaption></figure></div>
 <div class="figs">
-<figure><div class="pane"><img src="img/stent-coating.png" alt="Schematic of the polydopamine coating step"></div>
+<figure><div class="pane"><img src="stent-coating.png" alt="Schematic of the polydopamine coating step"></div>
 <figcaption>Polydopamine with hexamethylenediamine, deposited by immersion: an anchoring layer that sticks to a cobalt-chromium surface and leaves reactive groups behind.</figcaption></figure>
-<figure><div class="pane"><img src="img/stent-peptide.png" alt="Schematic of immersion in pentynoic acid to expose alkyne groups"></div>
+<figure><div class="pane"><img src="stent-peptide.png" alt="Schematic of immersion in pentynoic acid to expose alkyne groups"></div>
 <figcaption>Pentynoic acid exposes the alkyne groups, and click chemistry attaches the C15 peptide that captures endothelial progenitor cells.</figcaption></figure>
-<figure><div class="pane"><img src="img/stent-spray.png" alt="Schematic of spray coating with mesoporous silica nanoparticles"></div>
+<figure><div class="pane"><img src="stent-spray.png" alt="Schematic of spray coating with mesoporous silica nanoparticles"></div>
 <figcaption>Sirolimus held in mesoporous silica and sprayed onto the outer face, where the proliferation needs holding back.</figcaption></figure>
 </div>
 <p class="meth"><b>Covered:</b> surface chemistry on CoCr · click chemistry immobilization · mesoporous silica as a drug reservoir · spray coating · comparison against permanent-polymer, bioresorbable and polymer-free drug-eluting stents</p>
@@ -269,7 +269,7 @@ figcaption{font-size:14px;line-height:1.5;color:var(--soft);margin-top:12px}
 <p class="alt">Colorectal cancer: colostomy and the materials used in ostomy appliances</p>
 <p class="meta">Materials and engineered surfaces · Politecnico di Torino · team of 4 · <b>design</b></p>
 <p class="desc">The adhesive wafer that holds an ostomy bag to the body absorbs moisture and swells. It deforms, leaks, and taking it off removes skin, which is the most common complication people with a stoma report. We compared the hydrocolloid used in almost every product today against silicone-based alternatives, on the three things that decide whether the skin survives.</p>
-<div class="figs one"><figure><div class="pane"><img src="img/ostomy.svg" alt="Diagram comparing a hydrocolloid wafer swelling after 24 hours with a silicone wafer that keeps its shape, plus a comparison table"></div>
+<div class="figs one"><figure><div class="pane"><img src="ostomy.svg" alt="Diagram comparing a hydrocolloid wafer swelling after 24 hours with a silicone wafer that keeps its shape, plus a comparison table"></div>
 <figcaption>The failure mechanism, and the trade-off between the two materials.</figcaption></figure></div>
 <p class="meth"><b>Covered:</b> hydrocolloid composition and failure mechanism · microporous silicone · peel tests on porcine skin · a commercial silicone product and its clinical study · sensor-integrated bags and implanted stoma systems<br><b>Built on:</b> published peel-test work on porcine skin and the clinical evaluation of a commercial silicone ostomy system, both reported in the <i>British Journal of Nursing</i>, and a review of ostomy appliance materials in the <i>Journal of Composites Science</i>.</p>
 </article>
