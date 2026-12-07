@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300" font-family="IBM Plex Sans, system-ui, sans-serif">
+<style>
+.lbl{font-size:13px;fill:#2a2e33} .sm{font-size:11px;fill:#6b7177}
+.ln{stroke:#2a2e33;stroke-width:1.2;fill:none} .np{fill:#1f5f8b}
+.ray{stroke:#b8440f;stroke-width:1.2} .cell{fill:#fff;stroke:#2a2e33;stroke-width:1.1}
+</style>
+<rect width="760" height="300" fill="#fff"/>
+<g>
+<text class="lbl" x="40" y="26">2D monolayer</text>
+<text class="sm" x="40" y="44">every cell sees the same dose</text>
+<g class="ray"><path d="M60 62 v26 M100 62 v26 M140 62 v26 M180 62 v26 M220 62 v26"/>
+<path d="M56 84 l4 6 4-6M96 84 l4 6 4-6M136 84 l4 6 4-6M176 84 l4 6 4-6M216 84 l4 6 4-6" fill="none"/></g>
+<rect x="40" y="104" width="200" height="34" rx="2" class="cell"/>
+<g><ellipse cx="64" cy="121" rx="15" ry="9" class="cell"/><ellipse cx="100" cy="121" rx="15" ry="9" class="cell"/><ellipse cx="136" cy="121" rx="15" ry="9" class="cell"/><ellipse cx="172" cy="121" rx="15" ry="9" class="cell"/><ellipse cx="208" cy="121" rx="15" ry="9" class="cell"/></g>
+<g class="np"><circle cx="58" cy="100" r="2.6"/><circle cx="92" cy="100" r="2.6"/><circle cx="126" cy="100" r="2.6"/><circle cx="160" cy="100" r="2.6"/><circle cx="196" cy="100" r="2.6"/><circle cx="228" cy="100" r="2.6"/></g>
+<text class="sm" x="40" y="162">nanoparticles reach every cell</text>
+</g>
+<g transform="translate(300,0)">
+<text class="lbl" x="40" y="26">3D spheroid</text>
+<text class="sm" x="40" y="44">gradients, a rim, a hypoxic core</text>
+<g class="ray"><path d="M70 62 v22 M110 62 v22 M150 62 v22 M190 62 v22"/>
+<path d="M66 80 l4 6 4-6M106 80 l4 6 4-6M146 80 l4 6 4-6M186 80 l4 6 4-6" fill="none"/></g>
+<circle cx="130" cy="140" r="46" class="cell"/>
+<circle cx="130" cy="140" r="26" fill="#e9ecee" stroke="#9aa1a7" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="sm" x="130" y="144" text-anchor="middle">core</text>
+<g class="np"><circle cx="104" cy="104" r="2.6"/><circle cx="130" cy="96" r="2.6"/><circle cx="158" cy="106" r="2.6"/><circle cx="92" cy="130" r="2.6"/><circle cx="170" cy="134" r="2.6"/><circle cx="100" cy="162" r="2.6"/><circle cx="162" cy="164" r="2.6"/></g>
+<text class="sm" x="40" y="212">nanoparticles stop at the rim</text>
+</g>
+<g transform="translate(40,232)">
+<path class="ln" d="M0 44 H250 M0 44 V4"/>
+<path d="M0 10 C60 12 120 22 250 40" fill="none" stroke="#2a2e33" stroke-width="1.6"/>
+<path d="M0 10 C60 11 120 13 250 18" fill="none" stroke="#1f5f8b" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text class="sm" x="258" y="44">sarcoma cells</text><text class="sm" x="258" y="22">healthy fibroblasts</text>
+<text class="sm" x="0" y="60">dose</text><text class="sm" x="-34" y="10">viability</text>
+</g>
+<text class="sm" x="430" y="266">The question is not whether the particles kill cells,</text>
+<text class="sm" x="430" y="282">but whether they spare the healthy ones.</text>
+</svg>

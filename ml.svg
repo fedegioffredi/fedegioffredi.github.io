@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="IBM Plex Sans, DejaVu Sans, sans-serif">
+<style>
+.b{fill:#fff;stroke:#2a2e33;stroke-width:1.1}.t{font-size:12px;fill:#2a2e33}.s{font-size:10.5px;fill:#6b7177}
+.h{font-size:11px;fill:#1d5a86;font-weight:600}.a{stroke:#9aa1a7;stroke-width:1.1;fill:none;marker-end:url(#m)}
+</style>
+<defs><marker id="m" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6 z" fill="#9aa1a7"/></marker></defs>
+<rect width="900" height="330" fill="#fff"/>
+<rect x="14" y="128" width="96" height="46" rx="2" class="b"/>
+<text class="t" x="62" y="146" text-anchor="middle">Clinical</text><text class="t" x="62" y="162" text-anchor="middle">dataset</text>
+<text class="s" x="62" y="190" text-anchor="middle">cleaned</text>
+<path class="a" d="M112 151 H146"/>
+<rect x="148" y="100" width="104" height="34" rx="2" class="b"/><text class="t" x="200" y="121" text-anchor="middle">Construction set</text>
+<rect x="148" y="168" width="104" height="34" rx="2" class="b"/><text class="t" x="200" y="189" text-anchor="middle">Test set</text>
+<path class="a" d="M146 151 V117 H146"/><path class="a" d="M146 151 V185 H146"/>
+<text class="h" x="276" y="56">Three ways to build training and validation</text>
+<rect x="276" y="66" width="128" height="28" rx="2" class="b"/><text class="t" x="340" y="85" text-anchor="middle">Random split</text>
+<rect x="276" y="100" width="128" height="28" rx="2" class="b"/><text class="t" x="340" y="119" text-anchor="middle">Dendrogram</text>
+<rect x="276" y="134" width="128" height="28" rx="2" class="b"/><text class="t" x="340" y="153" text-anchor="middle">Self-organizing map</text>
+<path class="a" d="M254 117 H272"/>
+<text class="h" x="430" y="56">Two encodings</text>
+<rect x="430" y="76" width="118" height="28" rx="2" class="b"/><text class="t" x="489" y="95" text-anchor="middle">Codified variables</text>
+<rect x="430" y="112" width="118" height="28" rx="2" class="b"/><text class="t" x="489" y="131" text-anchor="middle">Yes / no variables</text>
+<path class="a" d="M406 114 H426"/>
+<rect x="430" y="158" width="118" height="40" rx="2" class="b"/>
+<text class="t" x="489" y="176" text-anchor="middle">Genetic algorithm</text><text class="s" x="489" y="190" text-anchor="middle">picks the variables</text>
+<path class="a" d="M489 142 V154"/>
+<text class="h" x="580" y="56">Classifiers</text>
+<rect x="580" y="66" width="96" height="28" rx="2" class="b"/><text class="t" x="628" y="85" text-anchor="middle">kNN</text>
+<rect x="580" y="100" width="96" height="28" rx="2" class="b"/><text class="t" x="628" y="119" text-anchor="middle">MLP</text>
+<rect x="580" y="134" width="96" height="28" rx="2" class="b"/><text class="t" x="628" y="153" text-anchor="middle">Bayesian</text>
+<path class="a" d="M550 114 H576"/>
+<g transform="translate(712,82)">
+<rect width="62" height="62" class="b"/><path d="M31 0 V62 M0 31 H62" stroke="#2a2e33" stroke-width="1.1"/>
+<rect x="1.5" y="1.5" width="28" height="28" fill="#1d5a86" opacity=".85"/><rect x="32.5" y="32.5" width="28" height="28" fill="#1d5a86" opacity=".85"/>
+<text class="s" x="31" y="80" text-anchor="middle">confusion matrix</text>
+<text class="s" x="31" y="94" text-anchor="middle">on each combination</text>
+</g>
+<path class="a" d="M680 114 H708"/>
+<path class="a" d="M254 185 H700 V152"/>
+<text class="s" x="470" y="204" text-anchor="middle">the test set is kept aside and used only at the end</text>
+<line x1="14" y1="248" x2="886" y2="248" stroke="#e1e4e6" stroke-width="1"/>
+<text class="s" x="14" y="272">Each split strategy is run with each encoding and each classifier, so the three sources of variation can be told apart:</text>
+<text class="s" x="14" y="290">how the data was divided, how the variables were written, and which model was fitted. The genetic algorithm runs inside</text>
+<text class="s" x="14" y="308">each branch rather than once over the whole set, so the selected features belong to that branch alone.</text>
+</svg>
